@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\bin\Debug\GUÍA_7.exe.config
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\bin\Debug\GUÍA_7.exe
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\bin\Debug\GUÍA_7.pdb
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\obj\Debug\GUÍA_7.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\obj\Debug\GUÍA_7.Form1.resources
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\obj\Debug\GUÍA_7.Form2.resources
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\obj\Debug\GUÍA_7.Properties.Resources.resources
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\obj\Debug\GUÍA_7.csproj.GenerateResource.cache
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\obj\Debug\GUÍA_7.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\obj\Debug\GUÍA_7.exe
+C:\Users\User\Desktop\GUÍA_7\GUÍA_7\obj\Debug\GUÍA_7.pdb

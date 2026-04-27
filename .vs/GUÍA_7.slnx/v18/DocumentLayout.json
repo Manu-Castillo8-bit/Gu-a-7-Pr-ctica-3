@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|C:\\Users\\User\\Desktop\\GU\u00CDA_7\\gu\u00EDa_7\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|solutionrelative:gu\u00EDa_7\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|C:\\Users\\User\\Desktop\\GU\u00CDA_7\\gu\u00EDa_7\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|solutionrelative:gu\u00EDa_7\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|C:\\Users\\User\\Desktop\\GU\u00CDA_7\\gu\u00EDa_7\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|solutionrelative:gu\u00EDa_7\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|C:\\Users\\User\\Desktop\\GU\u00CDA_7\\gu\u00EDa_7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|solutionrelative:gu\u00EDa_7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|c:\\users\\user\\desktop\\gu\u00EDa_7\\gu\u00EDa_7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|solutionrelative:gu\u00EDa_7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|C:\\Users\\User\\Desktop\\GU\u00CDA_7\\gu\u00EDa_7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F683C8E3-1C38-4BC2-8DC6-EAF52106D887}|GU\u00CDA_7\\GU\u00CDA_7.csproj|solutionrelative:gu\u00EDa_7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Form1.cs",
+              "RelativeDocumentMoniker": "GU\u00CDA_7\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Form1.cs",
+              "RelativeToolTip": "GU\u00CDA_7\\Form1.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAuwHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T15:06:28.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "conexion.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\conexion.cs",
+              "RelativeDocumentMoniker": "GU\u00CDA_7\\conexion.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\conexion.cs",
+              "RelativeToolTip": "GU\u00CDA_7\\conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T05:52:40.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Program.cs",
+              "RelativeDocumentMoniker": "GU\u00CDA_7\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Program.cs",
+              "RelativeToolTip": "GU\u00CDA_7\\Program.cs",
+              "ViewState": "AgIAAAgAAAAwMzMzMzM7wBIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T15:50:00.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Form2.cs",
+              "RelativeDocumentMoniker": "GU\u00CDA_7\\Form2.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Form2.cs",
+              "RelativeToolTip": "GU\u00CDA_7\\Form2.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAWwEMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:26:00.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Form1.cs",
+              "RelativeDocumentMoniker": "GU\u00CDA_7\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GU\u00CDA_7\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T05:35:52.548Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Form2.cs",
+              "RelativeDocumentMoniker": "GU\u00CDA_7\\Form2.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\GU\u00CDA_7\\GU\u00CDA_7\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GU\u00CDA_7\\Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T05:38:53.111Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
